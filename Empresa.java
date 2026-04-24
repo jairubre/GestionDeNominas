@@ -17,6 +17,7 @@ public class Empresa {
     }
 
     public void mostrarTrabajadores() {
+        System.out.println("Datos de la empresa: cif "+getCif()+", Nombre de la empresa "+getNombre());
         for (Trabajadores t1 : trabajadores) {
             System.out.println(t1.toString());
         }
