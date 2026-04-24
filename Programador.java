@@ -6,14 +6,15 @@ public class Programador extends Informatico {
 
 
     public double calcularSalario(){
-        double complemento=salarioBase*0.30;
+        double complemento=salarioBase*0.15;
         double salarioFinal=salarioBase+complemento;
         return salarioFinal;
     }
 
      @Override
-    public String toString() {
-        return "salario Final "+calcularSalario();
+     public String toString() {
+        return "Programador su dni es "+dni+", nombre "+nombre+", titulacion "+titulacion+", salario Base "+salarioBase
+        +", salario final "+calcularSalario();
     }
     
 }

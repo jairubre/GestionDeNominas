@@ -1,7 +1,7 @@
 public abstract class Trabajadores {
-    private String dni;
-    private String nombre;
-    private double salarioBase;
+    protected String dni;
+    protected String nombre;
+    protected double salarioBase;
 
     public Trabajadores(String dni, String nombre, double salarioBase) {
         this.dni = dni;
@@ -25,6 +25,11 @@ public abstract class Trabajadores {
   
 
     public abstract double calcularSalario();
+
+    
+   
+
+    
 
     
     
