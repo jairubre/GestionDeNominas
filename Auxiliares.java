@@ -5,8 +5,7 @@ public class Auxiliares extends Gestion {
     }
 
     public double calcularSalario() {
-        double complemento = antiguedad * 20;
-        double salarioFinal = salarioBase + complemento;
+        double salarioFinal = salarioBase + 100;
         return salarioFinal;
 
     }
