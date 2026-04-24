@@ -5,9 +5,7 @@ public class Administrativos extends Gestion {
     }
 
     public double calcularSalario(){
-        double complemento=antiguedad*20;
-        double salarioFinal=salarioBase+complemento;
-        return salarioFinal;
+        return salarioBase+(antiguedad*20);
 
     }
 

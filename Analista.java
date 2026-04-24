@@ -5,9 +5,8 @@ public class Analista extends Informatico{
     }
     @Override
     public double calcularSalario(){
-        double complemento=salarioBase*0.30;
-        double salarioFinal=salarioBase+complemento;
-        return salarioFinal;
+       
+        return salarioBase+(salarioBase*0.30);
     }
     @Override
      public String toString() {

@@ -6,9 +6,8 @@ public class Programador extends Informatico {
 
 
     public double calcularSalario(){
-        double complemento=salarioBase*0.15;
-        double salarioFinal=salarioBase+complemento;
-        return salarioFinal;
+
+        return salarioBase+(salarioBase*0.15);
     }
 
      @Override
